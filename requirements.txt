@@ -1,0 +1,21 @@
+# Core
+Flask>=2.2,<3
+
+# Templating (Jinja2 est fourni avec Flask mais on le précise si besoin)
+Jinja2>=3.0
+
+# Images / PDF / QR / typographie
+Pillow>=9.0
+qrcode>=7.3
+reportlab>=4.0
+
+# Pour le support de l'arabe / rendu bidirectionnel si tu en as besoin
+arabic-reshaper>=2.1
+python-bidi>=0.4
+
+# Déploiement
+gunicorn>=20.1
+
+# (optionnel) si tu utilises des connexions DB ou utilitaires supplémentaires
+# sqlite3 est dans la stdlib, mais pour d'autres DB :
+# psycopg2-binary>=2.9   # PostgreSQL driver (décommente si tu l'utilises)
